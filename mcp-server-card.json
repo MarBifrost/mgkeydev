@@ -1,0 +1,16 @@
+{
+  "name": "MGkey Website Agent Server",
+  "version": "1.0.0",
+  "description": "Agent access to public MGkey website information and contact resources.",
+  "endpoint": "https://mgkey-dev.com/.well-known/mcp/server-card.json",
+  "capabilities": {
+    "tools": true,
+    "resources": true
+  },
+  "tools": [
+    {
+      "name": "get_mgkey_contact",
+      "description": "Return MGkey's public contact details and key website pages."
+    }
+  ]
+}

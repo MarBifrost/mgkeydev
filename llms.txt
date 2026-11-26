@@ -1,0 +1,36 @@
+# MGkey
+
+> MGkey is a web development service based in Tbilisi, Georgia, building fast, modern websites for businesses.
+
+## Key pages
+
+- [Home](https://mgkey-dev.com/): Overview of MGkey and its web development services.
+- [About MGkey](https://mgkey-dev.com/about.html): Business background, location and specialization.
+- [Services](https://mgkey-dev.com/services.html): Website development, SEO and launch support services.
+- [Pricing](https://mgkey-dev.com/pricing.html): Website packages and pricing information.
+- [Contact](https://mgkey-dev.com/contact.html): Contact form, phone and email details.
+- [Blog](https://mgkey-dev.com/blog/): Articles and technical insights.
+- [Privacy Policy](https://mgkey-dev.com/privacy.html): Privacy and personal-data practices.
+- [Terms of Service](https://mgkey-dev.com/terms.html): Terms governing use of the website and services.
+
+## Services
+
+- Landing pages and presentation websites.
+- Corporate websites.
+- Portfolio websites.
+- E-commerce websites.
+- Python, Django, Flask and full-stack development.
+- Website optimization and launch support.
+
+## Contact
+
+- Website: https://mgkey-dev.com/
+- Email: contact@mgkey-dev.com
+- Phone: +995 595 362 232
+- Location: Tbilisi, Georgia
+- WhatsApp: https://wa.me/995593009007
+
+## Business
+
+- Owner: Mariam Gaprindashvili
+- Languages: Georgian, English and Russian
